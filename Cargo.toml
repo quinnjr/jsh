@@ -59,7 +59,7 @@ rustc-hash = "2.1"
 lasso = "0.7"
 
 # Small vector optimization (avoids heap for small collections)
-smallvec = "1.14"
+smallvec = "2.0"
 
 # Fast character/byte search using SIMD
 memchr = "2.7"
