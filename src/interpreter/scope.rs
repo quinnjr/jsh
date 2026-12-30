@@ -107,7 +107,7 @@ impl Scope {
 pub struct ScopeStack {
     /// Stack of scopes (SmallVec for common case of shallow nesting)
     /// Most scripts have 1-4 levels of nesting
-    scopes: SmallVec<[Scope; 4]>,
+    scopes: SmallVec<Scope, 4>,
 }
 
 impl Default for ScopeStack {

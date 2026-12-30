@@ -162,7 +162,7 @@ impl SimpleCommand {
 pub struct FlatCommand {
     /// Command name (index 0) and arguments (indices 1..)
     /// SmallVec avoids heap allocation for commands with ≤8 arguments
-    pub argv: SmallVec<[String; 8]>,
+    pub argv: SmallVec<String, 8>,
 }
 
 impl FlatCommand {

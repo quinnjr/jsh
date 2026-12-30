@@ -27,7 +27,7 @@ use std::io::Read;
 use std::path::PathBuf;
 
 /// Type alias for small argument vectors (most commands have < 8 args)
-pub type SmallArgs = SmallVec<[String; 8]>;
+pub type SmallArgs = SmallVec<String, 8>;
 
 /// Exit status of a command
 #[derive(Debug, Clone, Copy, Default)]
@@ -140,7 +140,7 @@ pub struct Interpreter {
     /// Parent shell PID (POSIX PPID)
     pub parent_pid: u32,
     /// Positional parameters (SmallVec for efficiency)
-    pub positional_params: SmallVec<[String; 16]>,
+    pub positional_params: SmallVec<String, 16>,
     /// Current working directory
     pub cwd: PathBuf,
     /// Loop depth (for break/continue)
