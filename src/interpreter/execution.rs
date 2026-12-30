@@ -289,7 +289,7 @@ impl Interpreter {
             let old_params = std::mem::take(&mut self.positional_params);
 
             // Expand all arguments
-            let mut expanded_args = smallvec::SmallVec::<[String; 16]>::new();
+            let mut expanded_args = smallvec::SmallVec::<String, 16>::new();
             for arg in args {
                 expanded_args.push(self.expand_word(arg)?);
             }

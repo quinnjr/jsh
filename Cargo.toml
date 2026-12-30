@@ -2,7 +2,7 @@
 name = "franken-shell"
 version = "0.1.0"
 edition = "2024"
-rust-version = "1.93"
+rust-version = "1.100"
 license = "MIT OR Apache-2.0"
 authors = ["Joseph R. Quinn"]
 description = "The vibe-coded shell that does everything stupidly™"
@@ -59,7 +59,7 @@ rustc-hash = "2.1"
 lasso = "0.7"
 
 # Small vector optimization (avoids heap for small collections)
-smallvec = "1.14"
+smallvec = "2.0"
 
 # Fast character/byte search using SIMD
 memchr = "2.7"
